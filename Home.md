@@ -1,3 +1,3 @@
 Deze wiki is gemaakt om documentatie en onderzoeken te publiceren. 
 * [Documentatie](/Documentatie)
-* [Onderzoeken](/Onderzoeken)
+* [Onderzoeken](https://github.com/360Squared/360Squared.github.io/wiki/Onderzoeken)
