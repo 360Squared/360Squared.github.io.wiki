@@ -1,0 +1,1 @@
+Deze wiki is gemaakt om documentatie en onderzoeken te publiceren. 
